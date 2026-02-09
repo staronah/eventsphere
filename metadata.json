@@ -1,0 +1,7 @@
+{
+  "name": "EventSphere - Premium Space Marketplace",
+  "description": "A sophisticated platform for discovering, booking, and managing luxury event halls and spaces.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
